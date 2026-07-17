@@ -1,0 +1,46 @@
+{
+	"name": "CustomRegisterFields",
+	"fantasyName": "Custom Register Fields",
+	"vendor": "ei1",
+	"type": "extension",
+	"target": "SCA,SCS",
+	"target_version": {
+		"SCA": ">=20.2.0",
+		"SCS": ">=20.2.0"
+	},
+	"version": "1.0.0",
+	"description": "An extension to add custom fields to customer registration form.",
+	"assets": {
+		"img": {
+			"files": []
+		},
+		"fonts": {
+			"files": []
+		}
+	},
+	"templates": {
+		"application": {
+			"checkout": {
+				"files": [
+					"Modules/Main/Templates/custom_register_fields_ei1_login_register.tpl"
+				]
+			}
+		}
+	},
+	"javascript": {
+		"entry_points": {
+			"checkout": "Modules/Main/JavaScript/CustomRegisterFields.ei1.Main.js"
+		},
+		"application": {
+			"checkout": {
+				"files": [
+					"Modules/Main/JavaScript/CustomRegisterFields.ei1.Main.js",
+					"Modules/Main/JavaScript/CustomRegisterFields.ei1.LoginRegister.View.js"
+				]
+			}
+		}
+	},
+	"path": "SuiteScripts/Deploy_Extensions/ei1/CustomRegisterFields@1.0.0",
+	"activation_id": "3",
+	"extension_id": "601"
+}
